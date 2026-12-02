@@ -3,4 +3,5 @@
   <Project Path="GameData/GameData.csproj" />
   <Project Path="GameLab2/GameLab2.csproj" />
   <Project Path="Lab6Functions/Lab6Functions.csproj" />
+  <Project Path="Lab6Tests/Lab6Tests.csproj" />
 </Solution>
