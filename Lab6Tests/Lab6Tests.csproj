@@ -1,0 +1,31 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- ЛР6: проект с тестами NUnit.
+       NUnit — сам фреймворк (атрибуты, Assert),
+       NUnit3TestAdapter — чтобы тесты были видны в Обозревателе тестов Visual Studio,
+       Microsoft.NET.Test.Sdk — запуск тестов в .NET (dotnet test / Visual Studio). -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.12.0" />
+    <PackageReference Include="NUnit" Version="3.14.0" />
+    <PackageReference Include="NUnit3TestAdapter" Version="4.6.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lab6Functions\Lab6Functions.csproj" />
+  </ItemGroup>
+
+  <!-- Класс BigNumber из игры (ЛР2) подключаем как ссылку на файл:
+       сама игра — WPF-приложение, поэтому берём только нужный класс, а не весь проект -->
+  <ItemGroup>
+    <Compile Include="..\GameLab2\BigNumber.cs" Link="BigNumber.cs" />
+  </ItemGroup>
+
+</Project>
