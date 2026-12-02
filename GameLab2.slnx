@@ -2,4 +2,5 @@
   <Project Path="EnemyEditor/EnemyEditor.csproj" />
   <Project Path="GameData/GameData.csproj" />
   <Project Path="GameLab2/GameLab2.csproj" />
+  <Project Path="Lab6Functions/Lab6Functions.csproj" />
 </Solution>
